@@ -16,6 +16,8 @@ struct TDelivery {
 
 struct Solution {
     long value;
+    long routeValue;
+    long deliveriesValue;
     std::vector<int> nodes;
     std::vector<bool> deliveries;
 };

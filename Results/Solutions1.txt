@@ -1,0 +1,360 @@
+
+
+Instance: /Random/random-5-10-1-uncorr.in
+Method: 1
+Tour: 0 2 4 1 3 
+Deliveries: 1 1 1 1 1 1 1 1 0 1 
+Objective value: 1736
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.000 s
+
+
+Instance: /Random/random-5-10-1-uncorr.in
+Method: 2
+Tour: 0 4 1 3 2 
+Deliveries: 1 1 1 1 1 1 0 1 1 1 
+Objective value: 1576
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.004 s
+
+
+Instance: /Random/random-5-10-1-uncorr.in
+Method: 3
+Tour: 0 4 1 3 2 
+Deliveries: 1 1 1 1 1 1 0 1 1 1 
+Objective value: 1576
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.002 s
+
+
+Instance: /Random/random-5-10-2-uncorr.in
+Method: 1
+Tour: 0 2 4 1 3 
+Deliveries: 1 0 0 1 0 1 1 1 1 1 
+Objective value: 1742
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.000 s
+
+
+Instance: /Random/random-5-10-2-uncorr.in
+Method: 2
+Tour: 0 2 1 4 3 
+Deliveries: 1 0 0 1 1 1 1 1 1 1 
+Objective value: 1629
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.003 s
+
+
+Instance: /Random/random-5-10-2-uncorr.in
+Method: 3
+Tour: 0 2 1 4 3 
+Deliveries: 1 0 0 1 1 1 1 1 1 1 
+Objective value: 1629
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.002 s
+
+
+Instance: /Random/random-5-10-3-uncorr.in
+Method: 1
+Tour: 0 3 1 4 2 
+Deliveries: 1 0 1 1 1 1 1 0 1 0 
+Objective value: 2346
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.000 s
+
+
+Instance: /Random/random-5-10-3-uncorr.in
+Method: 2
+Tour: 0 3 1 2 4 
+Deliveries: 1 1 1 1 1 1 1 0 1 0 
+Objective value: 2259
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.003 s
+
+
+Instance: /Random/random-5-10-3-uncorr.in
+Method: 3
+Tour: 0 3 1 4 2 
+Deliveries: 1 0 1 1 1 1 1 0 1 0 
+Objective value: 2346
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.002 s
+
+
+Instance: /Random/random-10-20-1-uncorr.in
+Method: 1
+Tour: 0 8 2 3 1 5 9 7 6 4 
+Deliveries: 1 0 1 1 0 0 1 1 0 0 1 1 1 0 1 1 0 1 1 1 
+Objective value: 2012
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.000 s
+
+
+Instance: /Random/random-10-20-1-uncorr.in
+Method: 2
+Tour: 0 5 4 6 7 9 1 3 8 2 
+Deliveries: 0 1 0 0 1 1 1 1 1 1 0 0 1 1 0 0 1 0 1 0 
+Objective value: 1779
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.056 s
+
+
+Instance: /Random/random-10-20-1-uncorr.in
+Method: 3
+Tour: 0 8 2 3 1 5 9 7 6 4 
+Deliveries: 1 0 1 1 0 0 1 1 0 0 1 1 1 0 1 1 0 1 1 1 
+Objective value: 1965
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.031 s
+
+
+Instance: /Random/random-10-20-2-uncorr.in
+Method: 1
+Tour: 0 9 4 7 6 5 1 8 2 3 
+Deliveries: 0 1 1 0 0 1 1 1 1 1 0 1 0 0 0 0 0 1 1 1 
+Objective value: 1958
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.000 s
+
+
+Instance: /Random/random-10-20-2-uncorr.in
+Method: 2
+Tour: 0 3 2 8 5 1 6 7 4 9 
+Deliveries: 1 0 1 1 1 0 0 1 0 1 1 1 1 1 1 1 1 0 1 0 
+Objective value: 1835
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.053 s
+
+
+Instance: /Random/random-10-20-2-uncorr.in
+Method: 3
+Tour: 0 9 3 2 8 1 5 6 4 7 
+Deliveries: 0 0 0 1 1 0 0 1 0 1 1 1 1 1 1 1 1 1 1 0 
+Objective value: 1883
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.033 s
+
+
+Instance: /Random/random-10-20-3-uncorr.in
+Method: 1
+Tour: 0 2 9 6 5 3 4 1 8 7 
+Deliveries: 1 1 0 1 0 1 0 0 0 1 0 0 1 0 1 1 0 1 0 0 
+Objective value: 1725
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.000 s
+
+
+Instance: /Random/random-10-20-3-uncorr.in
+Method: 2
+Tour: 0 5 3 4 1 8 7 6 9 2 
+Deliveries: 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 0 1 1 0 
+Objective value: 1444
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.053 s
+
+
+Instance: /Random/random-10-20-3-uncorr.in
+Method: 3
+Tour: 0 7 8 1 4 3 5 6 9 2 
+Deliveries: 1 0 1 0 1 1 1 1 1 0 1 1 0 1 0 1 1 0 1 1 
+Objective value: 1479
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.030 s
+
+
+Instance: /Random/random-20-50-1-uncorr.in
+Method: 1
+Tour: 0 17 16 3 4 5 11 12 19 13 8 2 9 7 18 1 6 15 14 10 
+Deliveries: 0 0 1 0 1 1 0 1 1 0 0 0 1 1 1 0 0 0 1 0 0 1 0 0 0 1 0 0 1 0 0 0 0 1 1 1 1 1 1 0 1 0 1 0 0 1 0 1 0 1 
+Objective value: 2750
+Best run time: 0.002 s
+Average total time: 0.000 s
+Total time: 0.002 s
+
+
+Instance: /Random/random-20-50-1-uncorr.in
+Method: 2
+Tour: 0 17 16 14 15 6 1 18 9 7 4 11 19 12 5 10 3 8 13 2 
+Deliveries: 0 0 0 0 1 0 0 0 1 0 0 0 0 1 0 0 1 0 1 1 1 0 0 1 0 1 0 1 1 1 1 1 1 1 1 1 1 0 1 0 0 0 0 1 0 0 1 1 0 0 
+Objective value: 3158
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 1.221 s
+
+
+Instance: /Random/random-20-50-1-uncorr.in
+Method: 3
+Tour: 0 10 4 19 12 11 5 3 13 8 2 9 7 18 1 6 15 14 17 16 
+Deliveries: 0 0 1 1 1 0 0 1 0 1 0 1 1 0 1 0 0 1 0 0 1 1 0 0 0 1 0 1 1 0 0 0 0 1 0 1 1 1 0 0 1 0 0 0 1 1 0 0 0 1 
+Objective value: 2820
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.957 s
+
+
+Instance: /Random/random-20-50-2-uncorr.in
+Method: 1
+Tour: 0 18 10 13 8 2 19 14 15 12 5 1 7 17 4 16 11 6 3 9 
+Deliveries: 1 1 0 1 1 0 0 1 0 0 1 1 1 1 0 0 1 0 0 0 1 0 1 0 1 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0 0 1 0 0 0 0 1 1 0 0 
+Objective value: 3569
+Best run time: 0.004 s
+Average total time: 0.000 s
+Total time: 0.004 s
+
+
+Instance: /Random/random-20-50-2-uncorr.in
+Method: 2
+Tour: 0 10 18 14 15 8 2 12 5 1 3 9 7 6 17 4 11 16 13 19 
+Deliveries: 1 0 0 1 1 0 0 0 1 1 1 1 1 1 1 0 1 0 1 0 0 0 1 0 1 0 1 0 0 1 1 0 0 1 0 0 1 0 0 0 0 0 1 0 1 0 1 0 0 0 
+Objective value: 2869
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 1.277 s
+
+
+Instance: /Random/random-20-50-2-uncorr.in
+Method: 3
+Tour: 0 18 19 14 12 1 5 3 9 7 17 4 16 11 6 8 15 2 13 10 
+Deliveries: 1 0 0 1 0 0 1 1 1 1 0 0 0 1 0 0 1 1 1 0 1 0 1 0 0 0 1 0 0 1 0 0 0 1 0 1 1 0 0 0 0 1 1 0 0 1 1 0 1 0 
+Objective value: 2572
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.848 s
+
+
+Instance: /Random/random-20-50-3-uncorr.in
+Method: 1
+Tour: 0 16 13 7 8 17 19 10 2 12 15 5 3 1 18 4 14 6 11 9 
+Deliveries: 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 1 1 1 1 0 1 1 0 1 0 1 1 1 1 1 1 1 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 
+Objective value: 3111
+Best run time: 0.002 s
+Average total time: 0.000 s
+Total time: 0.002 s
+
+
+Instance: /Random/random-20-50-3-uncorr.in
+Method: 2
+Tour: 0 19 16 13 7 17 8 9 11 6 14 3 1 4 18 5 10 2 15 12 
+Deliveries: 0 1 0 0 0 0 1 0 0 0 1 0 0 1 0 1 0 1 0 1 0 1 0 0 1 0 1 1 0 0 0 1 1 1 0 1 0 0 1 0 1 0 1 0 1 1 0 1 1 0 
+Objective value: 3038
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 1.271 s
+
+
+Instance: /Random/random-20-50-3-uncorr.in
+Method: 3
+Tour: 0 16 19 10 3 1 18 4 5 14 6 11 9 17 8 7 13 2 12 15 
+Deliveries: 0 0 0 0 1 0 0 1 0 1 1 1 1 1 1 0 1 1 0 1 0 1 1 0 0 1 0 1 0 1 1 0 1 1 0 0 0 1 0 0 0 1 0 0 0 0 0 0 1 1 
+Objective value: 2984
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 0.882 s
+
+
+Instance: /Random/random-30-100-1-uncorr.in
+Method: 1
+Tour: 0 23 14 3 19 8 24 29 13 17 7 1 26 20 9 4 25 2 10 15 28 11 21 27 22 18 16 12 5 6 
+Deliveries: 0 0 0 0 0 1 1 0 0 0 1 0 0 0 0 1 1 1 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 1 1 0 1 0 1 1 0 0 0 0 0 0 0 0 0 1 0 1 1 1 0 0 0 1 0 0 0 0 0 1 0 1 1 0 1 1 1 0 0 1 0 0 
+Objective value: 3192
+Best run time: 0.015 s
+Average total time: 0.000 s
+Total time: 0.015 s
+
+
+Instance: /Random/random-30-100-1-uncorr.in
+Method: 2
+Tour: 0 23 14 8 1 26 2 10 15 20 22 16 12 5 17 7 18 27 21 11 9 4 28 25 3 24 19 29 6 13 
+Deliveries: 0 0 0 0 0 1 1 0 0 0 1 0 0 0 1 1 1 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 1 0 0 0 0 0 0 1 1 0 1 0 1 0 0 0 1 0 0 1 0 1 0 1 0 0 1 1 0 1 0 0 0 1 0 0 0 0 1 0 1 0 1 0 0 1 1 0 0 0 0 0 1 0 0 0 0 0 1 1 0 1 0 0 0 
+Objective value: 4530
+Best run time: 0.002 s
+Average total time: 0.000 s
+Total time: 5.623 s
+
+
+Instance: /Random/random-30-100-1-uncorr.in
+Method: 3
+Tour: 0 23 25 4 20 26 8 24 29 6 13 1 9 28 2 10 15 11 21 27 16 22 18 12 5 7 17 19 3 14 
+Deliveries: 0 0 0 0 0 1 1 0 0 0 1 0 0 1 1 1 0 0 0 0 0 0 0 1 0 1 0 1 0 0 0 0 1 1 0 1 1 0 1 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 1 0 0 0 0 0 1 1 1 0 0 0 1 0 0 0 0 0 1 1 1 1 0 1 1 0 0 0 0 0 0 1 0 0 1 0 0 1 1 0 1 1 0 0 
+Objective value: 3826
+Best run time: 0.001 s
+Average total time: 0.000 s
+Total time: 4.909 s
+
+
+Instance: /Random/random-30-100-2-uncorr.in
+Method: 1
+Tour: 0 17 15 16 25 4 5 8 14 21 24 12 11 9 6 10 26 22 28 3 20 29 19 7 2 23 1 13 18 27 
+Deliveries: 0 0 0 1 1 0 0 1 0 0 0 1 0 1 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 1 0 0 1 1 1 0 0 1 0 0 0 1 0 0 0 0 1 0 1 0 1 1 1 1 0 0 0 1 0 0 0 0 0 0 1 1 0 1 0 0 0 1 1 1 0 0 0 0 0 1 0 0 0 0 0 1 1 0 0 0 1 0 1 0 0 
+Objective value: 2422
+Best run time: 0.016 s
+Average total time: 0.000 s
+Total time: 0.016 s
+
+
+Instance: /Random/random-30-100-2-uncorr.in
+Method: 2
+Tour: 0 17 15 9 12 21 24 14 8 5 4 29 19 28 22 3 26 6 11 7 16 25 20 10 2 23 13 1 18 27 
+Deliveries: 0 0 0 0 1 0 0 1 0 0 0 1 0 0 0 0 1 1 0 0 1 0 1 0 1 1 0 0 0 0 0 0 0 0 1 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 0 0 0 1 0 1 0 0 1 0 1 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0 0 1 0 1 0 1 1 0 0 0 1 1 1 1 0 
+Objective value: 3956
+Best run time: 0.001 s
+Average total time: 0.000 s
+Total time: 6.010 s
+
+
+Instance: /Random/random-30-100-2-uncorr.in
+Method: 3
+Tour: 0 15 29 20 19 4 5 8 14 24 21 12 11 6 1 13 28 17 16 25 27 18 3 22 26 9 7 10 2 23 
+Deliveries: 0 0 0 0 1 0 0 0 0 0 1 1 1 0 0 0 1 0 1 0 0 0 0 0 1 1 1 0 0 1 1 0 0 0 1 1 0 1 0 0 0 1 0 0 0 0 1 1 1 1 0 1 0 1 0 1 0 1 0 0 1 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 1 0 1 0 1 1 0 0 0 0 0 1 0 0 
+Objective value: 3913
+Best run time: 0.000 s
+Average total time: 0.000 s
+Total time: 3.938 s
+
+
+Instance: /Random/random-30-100-3-uncorr.in
+Method: 1
+Tour: 0 7 15 13 8 9 11 17 27 18 23 26 20 25 1 22 28 6 4 29 10 19 24 21 2 14 16 3 12 5 
+Deliveries: 1 0 0 1 0 1 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 1 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 1 0 0 1 1 1 0 1 0 0 0 0 1 0 0 0 1 1 0 0 1 0 1 0 0 0 0 1 0 0 0 0 0 1 1 1 1 1 1 0 0 0 0 1 0 
+Objective value: 3434
+Best run time: 0.016 s
+Average total time: 0.000 s
+Total time: 0.016 s
+
+
+Instance: /Random/random-30-100-3-uncorr.in
+Method: 2
+Tour: 0 7 8 13 26 18 17 6 11 9 15 22 1 28 23 4 14 19 10 24 2 29 21 5 20 25 27 16 3 12 
+Deliveries: 1 0 0 1 0 1 0 1 1 0 0 1 0 0 0 0 0 1 1 1 0 1 0 1 0 0 0 1 0 1 0 0 0 0 0 1 1 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 1 0 0 0 0 0 1 0 0 1 0 1 0 0 1 1 0 1 0 0 1 0 1 0 0 0 1 1 1 1 0 1 0 0 0 1 0 1 
+Objective value: 3743
+Best run time: 0.001 s
+Average total time: 0.000 s
+Total time: 5.179 s
+
+
+Instance: /Random/random-30-100-3-uncorr.in
+Method: 3
+Tour: 0 27 23 26 18 1 22 28 5 25 6 9 11 8 13 7 12 3 16 14 24 19 21 2 10 4 29 20 17 15 
+Deliveries: 0 0 0 0 0 1 0 1 0 0 1 1 1 0 0 0 0 1 0 0 0 1 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0 1 0 0 1 1 0 1 1 0 0 0 1 0 0 0 1 0 0 1 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 1 1 1 0 1 1 0 1 0 0 1 0 0 0 0 0 0 1 0 0 0 1 0 1 1 0 0 1 
+Objective value: 3479
+Best run time: 0.001 s
+Average total time: 0.000 s
+Total time: 3.751 s
