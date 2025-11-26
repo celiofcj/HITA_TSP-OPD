@@ -16,7 +16,7 @@
 #define INFINITYL 999999999
 
 int main() {
-    FILE *arqProblems = fopen("C:\\Users\\celio\\CLionProjects\\HITA_TSP-OPD\\Program\\testScenario.csv", "r");
+    FILE *arqProblems = fopen("E:\\repos\\HITA_TSP-OPD\\Program\\testScenario.csv", "r");
     if (!arqProblems) {
         std::cerr << "ERROR: File testScenario.csv not found\n";
         return 1;
